@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "MetriXhibit: indices and network models for the analysis of art exhibition ecosystems"
+message: "If you use these models, please cite this repository and the publication of the corresponding model."
+type: software
+authors:
+  - family-names: "Rodríguez-Ortega"
+    given-names: "Nuria"
+    affiliation: "Universidad de Málaga, iArtHis_Lab"
+  - family-names: "Romero Ferrón"
+    given-names: "Bárbara"
+    affiliation: "Leuphana University of Lüneburg, iArtHis_Lab"
+repository-code: "https://github.com/Complexhibit-Project/MetriXhibit"
+version: "0.1.0"
